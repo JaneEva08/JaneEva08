@@ -1,86 +1,62 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=534AB7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Jane+%F0%9F%91%8B;AI+Builder+%C2%B7+Vibe+Coder;%D0%A1%D1%82%D1%80%D0%BE%D1%8E+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%2C+%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B5+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%D1%82;MVP+%D0%B7%D0%B0+%D0%B4%D0%BD%D0%B8%2C+%D0%B0+%D0%BD%D0%B5+%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D1%8B)](https://git.io/typing-svg)
+![Шапка профиля](https://capsule-render.vercel.app/api?type=waving&color=534AB7&height=100&section=header)
 
-[![capsule-render](https://capsule-render.vercel.app/api?type=waving&color=534AB7&height=120&section=header&text=&fontSize=0)](https://github.com/kyechan99/capsule-render)
+# Евгения Толстых · Jane
 
-</div>
-
----
-
-## 🚀 Что умею
-
-**AI-разработка и агентные системы**
-- Проектирование мультиагентных систем: оркестратор + субагенты, делегирование задач, tool use
-- Интеграция Claude API, настройка системных промптов, управление памятью между сессиями
-- Локальные модели (Ollama, Qwen, Gemma) — триаж, классификация, черновая обработка данных
-- MCP-интеграции: Notion, Playwright, PostMyPost
-
-**Автоматизация процессов**
-- Сбор данных и ресёрч через Playwright MCP
-- Контент-конвейеры: от сбора материала до публикации через API
-- Telegram-боты с воронками, рассылками и CRM-логикой
-
-**Разработка приложений (вайб-кодинг)**
-- Desktop-приложения на Electron + Node.js
-- Веб-интерфейсы (HTML/CSS/JS), REST API, работа с JSON
-- Python-скрипты для автоматизации и обработки данных
-
----
-
-## 🛠 Стек
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Electron](https://img.shields.io/badge/-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-![Claude API](https://img.shields.io/badge/-Claude%20API-D4A574?style=for-the-badge)
-![Notion](https://img.shields.io/badge/-Notion%20MCP-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Telegram](https://img.shields.io/badge/-Telegram%20Bot%20API-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
-![Ollama](https://img.shields.io/badge/-Ollama-black?style=for-the-badge)
+**Автоматизация рабочих и личных процессов · Чат-боты · Сайты · ИИ-помощники**
 
 </div>
 
----
+Автоматизирую процессы под ваши сценарии — рабочие и личные. Начинаю с разбора: как у вас сейчас устроены дела — заявки, задачи, документы, планы, домашняя рутина, — где теряется время и что можно автоматизировать.
 
-## 📂 Проекты
+После разбора предлагаю варианты и помогаю выбрать подходящий: бот, связка с CRM или таблицами, сайт с калькулятором, ИИ-помощник или небольшая программа. Сначала оцениваем пользу, сложность и затраты на поддержку.
 
-| Проект | Что это | Стек |
-|--------|---------|------|
-| [AI Ассистент](https://github.com/ВАШ_НИК/AIassistent) | Десктопный личный помощник: чат с Claude, задачи по сферам жизни, помидоро-таймер, память, быстрый запуск приложений | Electron, Node.js, Claude API |
-| Контент-завод *(в разработке)* | Мультиагентная система: один источник → контент для нескольких TG-каналов, публикация автоматически | Python, Claude API, Notion MCP, PostMyPost |
-| EasyTgninja Bot | Telegram-бот с воронкой для канала по Telegram-продвижению: гайды, подписки на темы, рассылки | Python, Telegram Bot API, Notion |
+Моя основная профессия — руководитель отдела QA. Опыт тестирования помогает продумывать пользовательские сценарии, замечать риски и проверять результат: основной путь, ошибочный ввод и сбои. Разработку и автоматизацию развиваю как отдельное направление с помощью ИИ-инструментов.
 
----
+## Что могу предложить после разбора
 
-## 💡 Чем могу помочь
+- **ИИ-помощники и агенты** — задачи, планы, контент, документы и базы знаний.
+- **Программы под рутину** — органайзеры, генераторы отчётов, учёт и бронирование.
+- **Сайты и калькуляторы** — формы заявок, расчёт стоимости и передача данных.
+- **Чат-боты** — сбор заявок, запись, напоминания и работа с контентом.
+- **Интеграции** — обмен данными между ботом, сайтом, API, CRM и таблицами.
+- **Консультации по вайб-кодингу и автоматизации** — разбор задачи и выбор подхода, в том числе для самостоятельной работы.
 
-- **Автоматизация рутины** — любой повторяющийся процесс, который отнимает время
-- **AI-инструменты под задачу** — от простого бота до цепочки агентов
-- **Контент-системы** — сбор, обработка, генерация и публикация контента
-- **Быстрые MVP** — рабочий прототип за дни, а не месяцы
+Конкретный состав решения, технологии и сроки определяем после разбора задачи.
 
----
+## Как работаю
+
+1. Разбираю процесс и предлагаю варианты решения.
+2. Согласуем подходящий вариант, фиксируем объём, срок и стоимость.
+3. Показываю промежуточный результат и согласуем изменения.
+4. Проверяю сценарии, помогаю с запуском и объясняю, как пользоваться результатом.
+
+## Примеры проектов
+
+Здесь собраны личные и учебные проекты. В каждом репозитории описаны возможности, настройка и запуск.
+
+| Проект | Что показывает | Технологии |
+|---|---|---|
+| [Фоточка](https://github.com/JaneEva08/fotochka) | Учебный сайт фотопечати: калькулятор, форма заказа, сохранение заявок и уведомления во ВКонтакте | HTML/CSS/JavaScript, Node.js, SQLite, VK API |
+| [AI-органайзер](https://github.com/JaneEva08/ai-organizer) | Десктопное приложение для Windows: задачи по сферам жизни, напоминания, «Помодоро» и ИИ-ассистент | Electron, Node.js, API |
+| [Ассистент автора канала](https://github.com/JaneEva08/tg-content-assistant) | Telegram-бот для подготовки и редактирования постов с учётом стиля канала и контекста диалога | Python, aiogram, LLM API |
+| [PDF-чек-мейкер](https://github.com/JaneEva08/pdf-cheque-maker) | Генерация PDF из CSV-данных и HTML-шаблона | Python, Jinja2, WeasyPrint |
+
+## Инструменты
+
+Python · JavaScript · Node.js · Electron · HTML/CSS · SQL · Git · REST API · Telegram Bot API · ИИ-инструменты разработки
+
+Инструменты подбираю под задачу. Для меня важны понятный результат, возможность его проверить и дальнейшая поддержка.
+
+## Обсудить задачу
+
+[Мой профиль на маркетплейсе Зерокодера](https://marketplace.zerocoder.ru/zerocoder/21120)
+
+Опишите, как устроен процесс сейчас и что хочется упростить, — начнём с разбора и согласования решения.
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ВАШ_НИК&show_icons=true&theme=tokyonight&hide_border=true&title_color=534AB7&icon_color=534AB7)](https://github.com/ВАШ_НИК)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ВАШ_НИК&layout=compact&theme=tokyonight&hide_border=true&title_color=534AB7)](https://github.com/ВАШ_НИК)
-
-</div>
-
----
-
-<div align="center">
-
-[![capsule-render](https://capsule-render.vercel.app/api?type=waving&color=534AB7&height=80&section=footer)](https://github.com/kyechan99/capsule-render)
-
-*Строю вещи, которые экономят время — с Claude Code и здравым смыслом.*
-
-[![Telegram](https://img.shields.io/badge/-написать%20в%20Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ВАШ_НИК)
+![Нижняя часть профиля](https://capsule-render.vercel.app/api?type=waving&color=534AB7&height=70&section=footer)
 
 </div>
