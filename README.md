@@ -38,6 +38,7 @@
 
 | Проект | Что показывает | Технологии |
 |---|---|---|
+| [Сайт фотографа и мини-CRM](https://github.com/JaneEva08/photographer-website-crm) | Демонстрационный сайт для фотографа в Германии: DE/EN/RU, каталог услуг, приём заявок, мини-CRM и синхронизация с Google Sheets | Python, FastAPI, PostgreSQL, JavaScript, Docker Compose, Nginx |
 | [Фоточка](https://github.com/JaneEva08/fotochka) | Демонстрационный сайт фотопечати: калькулятор, форма заказа, сохранение заявок и уведомления во ВКонтакте | HTML/CSS/JavaScript, Node.js, SQLite, VK API |
 | [AI-органайзер](https://github.com/JaneEva08/ai-organizer) | Десктопное приложение для Windows: задачи по сферам жизни, напоминания, «Помодоро» и ИИ-ассистент | Electron, Node.js, API |
 | [Ассистент автора канала](https://github.com/JaneEva08/tg-content-assistant) | Telegram-бот для подготовки и редактирования постов с учётом стиля канала и контекста диалога | Python, aiogram, LLM API |
